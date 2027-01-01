@@ -34,7 +34,7 @@
 
     <!-- Header -->
     <text x="24" y="35" class="title">Steam Stats</text>
-    <text x="496" y="34" text-anchor="end" class="label">Offline</text>
+    <text x="496" y="34" text-anchor="end" class="label">In Game</text>
 
     <!-- Main counters -->
     <text x="24" y="82" class="big">64</text>
@@ -43,7 +43,7 @@
     <text x="135" y="82" class="big">189</text>
     <text x="135" y="102" class="label">Games</text>
 
-    <text x="275" y="82" class="big">4,314</text>
+    <text x="275" y="82" class="big">4,325</text>
     <text x="275" y="102" class="label">Achievements</text>
 
     <!-- Detail counters -->
@@ -57,13 +57,13 @@
 
     <circle cx="266" cy="136" r="4" fill="#66c0f4"/>
     <text x="278" y="141" class="label">Completion</text>
-    <text x="351" y="141" class="value">48%</text>
+    <text x="351" y="141" class="value">47%</text>
 
     <circle cx="404" cy="136" r="4" fill="#66c0f4"/>
     <text x="416" y="141" class="label">2 weeks</text>
-    <text x="467" y="141" class="value">16.8h</text>
+    <text x="467" y="141" class="value">21.4h</text>
 
     <!-- Footer -->
     <text x="24" y="179" class="footer">Updated automatically</text>
-    <text x="496" y="179" text-anchor="end" class="footer">2027-01-01 06:49 UTC</text>
+    <text x="496" y="179" text-anchor="end" class="footer">2027-01-01 19:49 UTC</text>
 </svg>
